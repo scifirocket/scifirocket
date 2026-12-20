@@ -7,12 +7,13 @@
             <br>
         <b>rocket or sci</b> <br>
             ────────────── <br>
-            <sub>any pronouns<br>
+            <sub>any pronouns<br></sub>
                 <br>
 <details>
 <summary></summary> 
-            scifi rocket fullfic<br>
-    doubles (if you even exist) dni, or iwec</sub>
+            <sub>scifi rocket fullfic<br></sub>
+              <sup>(yes the unadded skin)</sup> <br>
+  <sub>dbls (if you even exist) dni, or iwec</sub>
             </td>  
     </tr>
   </table>
