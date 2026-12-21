@@ -13,7 +13,11 @@
 <summary></summary> 
             <sub>scifi rocket fullfic<br></sub>
               <sup>(yes the unadded skin)</sup> <br>
-  <sub>dbls (if you even exist) dni, or iwec</sub>
+    
+  <sub>scifi dbls preferably dni<br>
+  (if u even exist), or iwec if needed..<br>
+  he is vry personal to me and has been <br>
+  for almost four years, thankss</sub>
             </td>  
     </tr>
   </table>
