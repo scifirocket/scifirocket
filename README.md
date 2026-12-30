@@ -1,23 +1,23 @@
 <div align="center">
-<br>
+<img align="center" src="https://files.catbox.moe/lnpwea.png" width=30% height=30%>
 <table>
     <tr>
       <td>
         <div align="center">
-            <br>
-        <b>rocket or sci</b> <br>
+        <b>rocketㅤ<sub>or</sub>ㅤscifi</b> <br>
+            <sup>any pronouns<br></sup>
             ────────────── <br>
-            <sub>any pronouns<br></sub>
-                <br>
+            <sup>adult.ㅤ-15 iwcuf.<br>
+                ADHD-C, CDS, DPDR . aiwc <br></sup>
 <details>
 <summary></summary> 
             <sub>scifi rocket fullfic<br></sub>
               <sup>(yes the unadded skin)</sup> <br>
     
-  <sub>scifi dbls preferably dni<br>
-  (if u even exist), or iwec if needed..<br>
-  he is vry personal to me and has been <br>
-  for almost four years, thankss</sub>
+  <sub>specifically scifi dbls dni plz lol<br>
+  this is the only doubles dni i have <br>
+  <br>
+  rocket doubles in general are fine <br></sub>
             </td>  
     </tr>
   </table>
