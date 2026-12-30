@@ -1,5 +1,5 @@
 <div align="center">
-<img align="center" src="https://files.catbox.moe/lnpwea.png" width=30% height=30%>
+<img align="center" src="https://files.catbox.moe/ppxp5w.png" width=30% height=30%>
 <table>
     <tr>
       <td>
